@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #F8F9FA;
+    color: #1A1A1A;
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .gold-gradient-text {
+    background: linear-gradient(135deg, #E8CC70 0%, #D4AF37 50%, #C5A059 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .gold-shimmer-border {
+    border-color: rgba(212, 175, 55, 0.35);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .gold-shimmer-border:hover {
+    border-color: rgba(212, 175, 55, 0.9);
+    box-shadow: 0 0 24px rgba(212, 175, 55, 0.22);
+  }
+}
+
+/* Custom subtle architectural grid pattern */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(212, 175, 55, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 175, 55, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
